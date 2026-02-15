@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="年夜饭邀请函 - 大年二十八晚戌时 大悦花园">
+    <title>年夜饭邀请函 - 小宝舅</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --gold: #c9a227; --gold-light: #e8d48b; --gold-dark: #8b7355; --black: #0d0d0d; --cream: #f5f0e6; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Noto Serif SC', serif; background: var(--black); color: var(--cream); min-height: 100vh; overflow-x: hidden; }
+        .page { min-height: 100vh; padding: 2rem 1.5rem; display: flex; flex-direction: column; justify-content: center; position: relative; }
+        .cover-page { text-align: center; background: linear-gradient(145deg, var(--black) 0%, #1a1510 50%, var(--black) 100%); }
+        .cover-page::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at center, rgba(201,162,39,0.08) 0%, transparent 70%); pointer-events: none; }
+        .invitation-badge { display: inline-block; padding: 0.4rem 1.5rem; border: 1px solid var(--gold); color: var(--gold); font-size: 0.75rem; letter-spacing: 0.3em; margin-bottom: 2rem; }
+        .cover-title { font-size: 2rem; font-weight: 700; color: var(--gold); margin-bottom: 0.5rem; letter-spacing: 0.15em; }
+        .cover-subtitle { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold-light); opacity: 0.9; letter-spacing: 0.1em; }
+        .guest-name { font-size: 1.5rem; color: var(--gold); margin: 2.5rem 0 2rem; padding: 0.8rem 2rem; border-top: 1px solid rgba(201,162,39,0.4); border-bottom: 1px solid rgba(201,162,39,0.4); }
+        .cover-info { margin-top: 2rem; font-size: 0.95rem; line-height: 2.2; color: var(--gold-light); opacity: 0.95; }
+        .cover-info span { color: var(--gold); }
+        .menu-page { background: linear-gradient(180deg, var(--black) 0%, #151210 100%); }
+        .menu-title { text-align: center; font-size: 1.4rem; color: var(--gold); margin-bottom: 2rem; letter-spacing: 0.2em; }
+        .dish-item { display: flex; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid rgba(201,162,39,0.2); }
+        .dish-item:last-child { border-bottom: none; }
+        .dish-image { width: 70px; height: 70px; background: linear-gradient(135deg, rgba(201,162,39,0.15) 0%, rgba(139,115,85,0.2) 100%); border: 1px solid rgba(201,162,39,0.3); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; color: var(--gold); opacity: 0.7; }
+        .dish-content { flex: 1; }
+        .dish-category { font-size: 0.7rem; color: var(--gold-dark); letter-spacing: 0.15em; margin-bottom: 0.2rem; }
+        .dish-name-zh { font-size: 1rem; color: var(--cream); font-weight: 600; }
+        .dish-name-fr { font-family: 'Cormorant Garamond', serif; font-size: 0.85rem; color: var(--gold-light); font-style: italic; margin-top: 0.2rem; }
+        .blessing-page { text-align: center; background: linear-gradient(180deg, #151210 0%, var(--black) 100%); }
+        .blessing-title { font-size: 1.2rem; color: var(--gold); margin-bottom: 1.5rem; letter-spacing: 0.15em; }
+        .lyrics-box { padding: 1.5rem; border: 1px solid rgba(201,162,39,0.4); margin-bottom: 2rem; text-align: left; line-height: 2; font-size: 0.95rem; color: var(--gold-light); }
+        .lyrics-box::before { content: '"'; font-size: 2rem; color: var(--gold); opacity: 0.5; }
+        .horse-blessing { font-size: 1rem; color: var(--gold); line-height: 1.8; padding: 1rem; }
+        .horse-blessing strong { color: var(--gold-light); }
+        .footer-note { margin-top: 2rem; font-size: 0.8rem; color: var(--gold-dark); }
+        @media (max-width: 380px) { .cover-title { font-size: 1.6rem; } .dish-name-zh { font-size: 0.95rem; } }
+    </style>
+</head>
+<body>
+    <section class="page cover-page">
+        <div class="invitation-badge">INVITATION</div>
+        <h1 class="cover-title">年夜饭邀请函</h1>
+        <p class="cover-subtitle">Réveillon du Nouvel An</p>
+        <div class="guest-name">诚邀 小宝舅</div>
+        <div class="cover-info">
+            <p><span>用餐时间</span> 大年二十八晚戌时</p>
+            <p><span>用餐地点</span> 大悦花园</p>
+            <p><span>Date</span> La veille du Nouvel An · Soir</p>
+            <p><span>Lieu</span> Jardin de la Joie</p>
+        </div>
+    </section>
+    <section class="page menu-page">
+        <h2 class="menu-title">· MENU 菜单 ·</h2>
+        <div class="dish-item"><div class="dish-image">凉菜</div><div class="dish-content"><div class="dish-category">AMUSE-BOUCHE</div><div class="dish-name-zh">柿柿如意</div><div class="dish-name-fr">Kaki & Vœux Réalisés</div></div></div>
+        <div class="dish-item"><div class="dish-image">头盘</div><div class="dish-content"><div class="dish-category">ENTRÉE</div><div class="dish-name-zh">布列塔尼荟萃</div><div class="dish-name-fr">Assortiment Breton</div></div></div>
+        <div class="dish-item"><div class="dish-image">主菜</div><div class="dish-content"><div class="dish-category">PLAT PRINCIPAL</div><div class="dish-name-zh">春韭红汤浸鱼</div><div class="dish-name-fr">Poisson Poché au Bouillon Rouge aux Poireaux</div></div></div>
+        <div class="dish-item"><div class="dish-image">主菜</div><div class="dish-content"><div class="dish-category">PLAT PRINCIPAL</div><div class="dish-name-zh">珍菌黑金焖饭</div><div class="dish-name-fr">Riz Noir aux Champignons Précieux</div></div></div>
+        <div class="dish-item"><div class="dish-image">主菜</div><div class="dish-content"><div class="dish-category">PLAT PRINCIPAL</div><div class="dish-name-zh">迷迭香羊排</div><div class="dish-name-fr">Côtelettes d'Agneau au Romarin</div></div></div>
+        <div class="dish-item"><div class="dish-image">蔬菜</div><div class="dish-content"><div class="dish-category">LÉGUMES</div><div class="dish-name-zh">风生水起沙律</div><div class="dish-name-fr">Salade « Vent et Vagues »</div></div></div>
+        <div class="dish-item"><div class="dish-image">小吃</div><div class="dish-content"><div class="dish-category">ACCOMPAGNEMENT</div><div class="dish-name-zh">法式酿土豆</div><div class="dish-name-fr">Pommes de Terre Farcies à la Française</div></div></div>
+        <div class="dish-item"><div class="dish-image">甜品</div><div class="dish-content"><div class="dish-category">DESSERT</div><div class="dish-name-zh">柠香马蹄爽</div><div class="dish-name-fr">Sorbet aux Marrons d'Eau et Citron Vert</div></div></div>
+    </section>
+    <section class="page blessing-page">
+        <h2 class="blessing-title">· 为你挑选的祝福 ·</h2>
+        <div class="lyrics-box">美梦夸张到 引来大笑 也想记低<br>手紧些 都可以继续爱</div>
+        <div class="horse-blessing"><strong>马年祝福</strong><br>马年快乐，马到功成。愿新年笑口常开，手紧些也继续爱——年夜饭的欢乐时光，等你来一起记低！</div>
+        <p class="footer-note">期待与你共度佳節 · À bientôt</p>
+    </section>
+</body>
+</html>
